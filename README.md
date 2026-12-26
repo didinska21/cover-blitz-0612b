@@ -29,4 +29,6 @@ The program reads the batch file from `MAKEFUN_INPUT_DIR` (falling back to
 `/input`) and writes the matching `.out` file to `MAKEFUN_OUTPUT_DIR`
 (falling back to `/output`), one answer per line in input order. With no
 input file present it reads standard input instead, which keeps the
-brief's sample runnable by hand.
+brief's sample runnable by hand. Answers are exact minima, never greedy
+approximations: the search only stops once a cover size is proven
+feasible and every smaller size has been ruled out.
